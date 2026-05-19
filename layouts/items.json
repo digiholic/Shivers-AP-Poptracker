@@ -1,0 +1,164 @@
+{
+    "shared_item_grid_horizontal": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "horizontal",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 36,
+                        "item_width": 36,
+                        "rows": [
+                            [
+                                "Ash(Top)",
+                                "Ash(Bottom)",
+                                "Cloth(Top)",
+                                "Cloth(Bottom)",
+                                "Crystal(Top)",
+                                "Crystal(Bottom)",
+                                "Lightning(Top)",
+                                "Lightning(Bottom)" 
+                            ],
+                            [
+                                "Metal(Top)",
+                                "Metal(Bottom)",
+                                "Sand(Top)",
+                                "Sand(Bottom)",
+                                "Oil(Top)",
+                                "Oil(Bottom)",
+                                "Water(Top)",
+                                "Water(Bottom)"
+                            ],
+                            [
+                                "Wax(Top)",
+                                "Wax(Bottom)",
+                                "Wood(Top)",
+                                "Wood(Bottom)"
+                            ],
+                            [
+                                "UndergroundLake",
+                                "OfficeElevator",
+                                "Office",
+                                "Workshop",
+                                "BedroomElevator",
+                                "Bedroom",
+                                "Greenhouse",
+                                "FrontDoor"
+                            ],
+                            [
+                                "Library",
+                                "Three-FloorElevator",
+                                "GeneratorRoom",
+                                "EgyptRoom",
+                                "PrehistoricRoom",
+                                "ProjectorRoom",
+                                "ShamanRoom",
+                                "TortureRoom"
+                            ],
+                            [
+                                "Janitor'sCloset",
+                                "OceanRoom",
+                                "UFORoom",
+                                "PuzzleRoom"
+                            ],
+                            [
+                                "crawling",
+                                "easierlyre, easierlyre_stage1"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "shared_item_grid_vertical": {
+        "type": "array",
+        "orientation": "vertical",
+        "margin": "0,0",
+        "content": [
+            {
+                "type": "array",
+                "orientation": "vertical",
+                "margin": "0,0",
+                "content": [
+                    {
+                        "type": "itemgrid",
+                        "item_margin": "2, 2",
+                        "h_alignment": "left",
+                        "item_h_alignment": "center",
+                        "item_v_alignment": "center",
+                        "item_height": 36,
+                        "item_width": 36,
+                        "rows": [
+                            [
+                                "Ash(Top)",
+                                "Ash(Bottom)",
+                                "Cloth(Top)",
+                                "Cloth(Bottom)",
+                                "Crystal(Top)",
+                                "Crystal(Bottom)",
+                                "Lightning(Top)",
+                                "Lightning(Bottom)" 
+                            ],
+                            [
+                                "Metal(Top)",
+                                "Metal(Bottom)",
+                                "Sand(Top)",
+                                "Sand(Bottom)",
+                                "Oil(Top)",
+                                "Oil(Bottom)",
+                                "Water(Top)",
+                                "Water(Bottom)"
+                            ],
+                            [
+                                "Wax(Top)",
+                                "Wax(Bottom)",
+                                "Wood(Top)",
+                                "Wood(Bottom)"
+                            ],
+                            [
+                                "UndergroundLake",
+                                "OfficeElevator",
+                                "Office",
+                                "Workshop",
+                                "BedroomElevator",
+                                "Bedroom",
+                                "Greenhouse",
+                                "FrontDoor"
+                            ],
+                            [
+                                "Library",
+                                "Three-FloorElevator",
+                                "GeneratorRoom",
+                                "EgyptRoom",
+                                "PrehistoricRoom",
+                                "ProjectorRoom",
+                                "ShamanRoom",
+                                "TortureRoom"
+                            ],
+                            [
+                                "Janitor'sCloset",
+                                "OceanRoom",
+                                "UFORoom",
+                                "PuzzleRoom"
+                            ],
+                            [
+                                "crawling",
+                                "easierlyre, easierlyre_stage1"
+                            ]
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

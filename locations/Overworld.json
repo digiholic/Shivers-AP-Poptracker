@@ -1,0 +1,496 @@
+[
+    {
+        "name": "Overworld",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+            " "
+        ],
+        "children": [
+            {
+                "name": "Museum",
+                "chest_unopened_img": "/images/items/close.png",
+                "chest_opened_img": "/images/items/open.png",
+                "overlay_background": "#000000",
+                "access_rules": [
+                    " "
+                ],
+                "sections": [
+                    {
+                        "name": "Puzzle Hints - Mailbox",
+                        "ref": "Museum/Outside/Puzzle Hints/Mailbox"
+                    },
+                    {
+                        "name": "Puzzle Hints - Orange Symbol",
+                        "ref": "Museum/Outside/Puzzle Hints/Orange Symbol"
+                    },
+                    {
+                        "name": "Puzzle Hints - Silver Symbol",
+                        "ref": "Museum/Outside/Puzzle Hints/Silver Symbol"
+                    },
+                    {
+                        "name": "Puzzle Hints - Green Symbol",
+                        "ref": "Museum/Outside/Puzzle Hints/Green Symbol"
+                    },
+                    {
+                        "name": "Puzzle Hints - White Symbol",
+                        "ref": "Museum/Outside/Puzzle Hints/White Symbol"
+                    },
+                    {
+                        "name": "Puzzle Hints - Brown Symbol",
+                        "ref": "Museum/Outside/Puzzle Hints/Brown Symbol"
+                    },
+                    {
+                        "name": "Puzzle Hints - Tan Symbol",
+                        "ref": "Museum/Outside/Puzzle Hints/Tan Symbol"
+                    },
+                    {
+                        "name": "Outside - Puzzle Solved Combination Lock",
+                        "ref": "Museum/Outside/Puzzle Solved Combination Lock"
+                    },
+                    {
+                        "name": "Outside - Puzzle Solved Gears",
+                        "ref": "Museum/Outside/Puzzle Solved Gears"
+                    },
+                    {
+                        "name": "Outside - Puzzle Solved Stone Henge",
+                        "ref": "Museum/Outside/Puzzle Solved Stone Henge"
+                    },
+                    {
+                        "name": "Outside - Puzzle Solved Office Elevator",
+                        "ref": "Museum/Outside/Puzzle Solved Office Elevator"
+                    },
+                    {
+                        "name": "Outside - Puzzle Solved Three Floor Elevator",
+                        "ref": "Museum/Outside/Puzzle Solved Three Floor Elevator"
+                    },
+                    {
+                        "name": "Underground Lake - Flashback Memory Obtained Windlenots Ghost",
+                        "ref": "Museum/Underground Lake/Flashback Memory Obtained Windlenots Ghost"
+                    },
+                    {
+                        "name": "Underground Lake - Flashback Memory Obtained Egyptian Hieroglyphics Explained",
+                        "ref": "Museum/Underground Lake/Flashback Memory Obtained Egyptian Hieroglyphics Explained"
+                    },
+                    {
+                        "name": "Puzzle Hints - Atlantis Map",
+                        "ref": "Museum/Office/Puzzle Hints/Atlantis Map"
+                    },
+                    {
+                        "name": "Puzzle Hints - Tape Recorder Heard",
+                        "ref": "Museum/Office/Puzzle Hints/Tape Recorder Heard"
+                    },
+                    {
+                        "name": "Office - Flashback Memory Obtained Scrapbook",
+                        "ref": "Museum/Office/Flashback Memory Obtained Scrapbook"
+                    },
+                    {
+                        "name": "Office - Puzzle Solved Bedroom Elevator",
+                        "ref": "Museum/Office/Puzzle Solved Bedroom Elevator"
+                    },
+                    {
+                        "name": "Puzzle Hints - Basilisk Bone Fragments",
+                        "ref": "Museum/Workshop/Puzzle Hints/Basilisk Bone Fragments"
+                    },
+                    {
+                        "name": "Workshop - Puzzle Solved Workshop Drawers",
+                        "ref": "Museum/Workshop/Puzzle Solved Workshop Drawers"
+                    },
+                    {
+                        "name": "Bedroom - Flashback Memory Obtained Professor Windlenots Diary",
+                        "ref": "Museum/Bedroom/Flashback Memory Obtained Professor Windlenots Diary"
+                    },
+                    {
+                        "name": "Information Plaque - Transforming Masks",
+                        "ref": "Museum/Lobby/Information Plaque/Transforming Masks"
+                    },
+                    {
+                        "name": "Information Plaque - Jade Skull",
+                        "ref": "Museum/Lobby/Information Plaque/Jade Skull"
+                    },
+                    {
+                        "name": "Lobby - Puzzle Solved Theater Door",
+                        "ref": "Museum/Lobby/Puzzle Solved Theater Door"
+                    },
+                    {
+                        "name": "Lobby - Flashback Memory Obtained Museum Brochure",
+                        "ref": "Museum/Lobby/Flashback Memory Obtained Museum Brochure"
+                    },
+                    {
+                        "name": "Library - Puzzle Solved Library Statue",
+                        "ref": "Museum/Library/Puzzle Solved Library Statue"
+                    },
+                    {
+                        "name": "Library - Flashback Memory Obtained In Search of the Unexplained",
+                        "ref": "Museum/Library/Flashback Memory Obtained In Search of the Unexplained"
+                    },
+                    {
+                        "name": "Library - Flashback Memory Obtained South American Pictographs",
+                        "ref": "Museum/Library/Flashback Memory Obtained South American Pictographs"
+                    },
+                    {
+                        "name": "Library - Flashback Memory Obtained Mythology of the Stars",
+                        "ref": "Museum/Library/Flashback Memory Obtained Mythology of the Stars"
+                    },
+                    {
+                        "name": "Library - Flashback Memory Obtained Black Book",
+                        "ref": "Museum/Library/Flashback Memory Obtained Black Book"
+                    },
+                    {
+                        "name": "Maintenance Tunnels - Flashback Memory Obtained Beths Address Book",
+                        "ref": "Museum/Maintenance Tunnels/Flashback Memory Obtained Beths Address Book"
+                    },
+                    {
+                        "name": "Puzzle Hints - Elevator Writing",
+                        "ref": "Museum/Elevator/Puzzle Hints/Elevator Writing"
+                    },
+                    {
+                        "name": "Generator - Beths Body Page 17",
+                        "ref": "Museum/Generator/Beths Body Page 17"
+                    },
+                    {
+                        "name": "Puzzle Hints - Beths Note",
+                        "ref": "Museum/Theater/Puzzle Hints/Beths Note"
+                    },
+                    {
+                        "name": "Theater - Puzzle Solved Clock Tower Door",
+                        "ref": "Museum/Theater/Puzzle Solved Clock Tower Door"
+                    },
+                    {
+                        "name": "Puzzle Hints - Shaman Security Camera",
+                        "ref": "Museum/Clock Tower/Puzzle Hints/Shaman Security Camera"
+                    },
+                    {
+                        "name": "Clock Tower - Puzzle Solved Clock Chains",
+                        "ref": "Museum/Clock Tower/Puzzle Solved Clock Chains"
+                    },
+                    {
+                        "name": "Clock Tower - Flashback Memory Obtained Beths Ghost",
+                        "ref": "Museum/Clock Tower/Flashback Memory Obtained Beths Ghost"
+                    },
+                    {
+                        "name": "Projector - Flashback Memory Obtained Theater Movie",
+                        "ref": "Museum/Projector/Flashback Memory Obtained Theater Movie"
+                    },
+                    {
+                        "name": "Information Plaque - Bronze Unicorn",
+                        "ref": "Museum/Prehistoric/Information Plaque/Bronze Unicorn"
+                    },
+                    {
+                        "name": "Information Plaque - Griffin",
+                        "ref": "Museum/Prehistoric/Information Plaque/Griffin"
+                    },
+                    {
+                        "name": "Information Plaque - Eagles Nest",
+                        "ref": "Museum/Prehistoric/Information Plaque/Eagles Nest"
+                    },
+                    {
+                        "name": "Information Plaque - Large Spider",
+                        "ref": "Museum/Prehistoric/Information Plaque/Large Spider"
+                    },
+                    {
+                        "name": "Information Plaque - Starfish",
+                        "ref": "Museum/Prehistoric/Information Plaque/Starfish"
+                    },
+                    {
+                        "name": "Puzzle Hints - Sirens Song Heard",
+                        "ref": "Museum/Ocean/Puzzle Hints/Sirens Song Heard"
+                    },
+                    {
+                        "name": "Information Plaque - Quartz Crystal",
+                        "ref": "Museum/Ocean/Information Plaque/Quartz Crystal"
+                    },
+                    {
+                        "name": "Information Plaque - Poseidon",
+                        "ref": "Museum/Ocean/Information Plaque/Poseidon"
+                    },
+                    {
+                        "name": "Information Plaque - Colossus of Rhodes",
+                        "ref": "Museum/Ocean/Information Plaque/Colossus of Rhodes"
+                    },
+                    {
+                        "name": "Information Plaque - Poseidons Temple",
+                        "ref": "Museum/Ocean/Information Plaque/Poseidons Temple"
+                    },
+                    {
+                        "name": "Ocean - Puzzle Solved Atlantis",
+                        "ref": "Museum/Ocean/Puzzle Solved Atlantis"
+                    },
+                    {
+                        "name": "Ocean - Puzzle Solved Organ",
+                        "ref": "Museum/Ocean/Puzzle Solved Organ"
+                    },
+                    {
+                        "name": "Ocean - Flashback Memory Obtained Museum Blueprints",
+                        "ref": "Museum/Ocean/Flashback Memory Obtained Museum Blueprints"
+                    },
+                    {
+                        "name": "Information Plaque - Subterranean World",
+                        "ref": "Museum/Subterranean/Information Plaque/Subterranean World"
+                    },
+                    {
+                        "name": "Information Plaque - Dero",
+                        "ref": "Museum/Subterranean/Information Plaque/Dero"
+                    },
+                    {
+                        "name": "Subterranean - Puzzle Solved Maze Door",
+                        "ref": "Museum/Subterranean/Puzzle Solved Maze Door"
+                    },
+                    {
+                        "name": "Puzzle Hints - Egyptian Sphinx Heard",
+                        "ref": "Museum/Egypt/Puzzle Hints/Egyptian Sphinx Heard"
+                    },
+                    {
+                        "name": "Information Plaque - Tomb of the Ixupi",
+                        "ref": "Museum/Egypt/Information Plaque/Tomb of the Ixupi"
+                    },
+                    {
+                        "name": "Information Plaque - The Sphinx",
+                        "ref": "Museum/Egypt/Information Plaque/The Sphinx"
+                    },
+                    {
+                        "name": "Information Plaque - Curse of Anubis",
+                        "ref": "Museum/Egypt/Information Plaque/Curse of Anubis"
+                    },
+                    {
+                        "name": "Egypt - Puzzle Solved Columns of RA",
+                        "ref": "Museum/Egypt/Puzzle Solved Columns of RA"
+                    },
+                    {
+                        "name": "Egypt - Puzzle Solved Burial Door",
+                        "ref": "Museum/Egypt/Puzzle Solved Burial Door"
+                    },
+                    {
+                        "name": "Information Plaque - Norse Burial Ship",
+                        "ref": "Museum/Burial/Information Plaque/Norse Burial Ship"
+                    },
+                    {
+                        "name": "Information Plaque - Paracas Burial Bundles",
+                        "ref": "Museum/Burial/Information Plaque/Paracas Burial Bundles"
+                    },
+                    {
+                        "name": "Information Plaque - Spectacular Coffins of Ghana",
+                        "ref": "Museum/Burial/Information Plaque/Spectacular Coffins of Ghana"
+                    },
+                    {
+                        "name": "Information Plaque - Cremation",
+                        "ref": "Museum/Burial/Information Plaque/Cremation"
+                    },
+                    {
+                        "name": "Information Plaque - Animal Crematorium",
+                        "ref": "Museum/Burial/Information Plaque/Animal Crematorium"
+                    },
+                    {
+                        "name": "Burial - Puzzle Solved Chinese Solitaire",
+                        "ref": "Museum/Burial/Puzzle Solved Chinese Solitaire"
+                    },
+                    {
+                        "name": "Burial - Flashback Memory Obtained Merricks Notebook",
+                        "ref": "Museum/Burial/Flashback Memory Obtained Merricks Notebook"
+                    },
+                    {
+                        "name": "Information Plaque - Witch Doctors of the Congo",
+                        "ref": "Museum/Shaman/Information Plaque/Witch Doctors of the Congo"
+                    },
+                    {
+                        "name": "Information Plaque - Sarombe doctor of Mozambique",
+                        "ref": "Museum/Shaman/Information Plaque/Sarombe doctor of Mozambique"
+                    },
+                    {
+                        "name": "Shaman - Puzzle Solved Shaman Drums",
+                        "ref": "Museum/Shaman/Puzzle Solved Shaman Drums"
+                    },
+                    {
+                        "name": "Information Plaque - Fishermans Canoe God",
+                        "ref": "Museum/Gods/Information Plaque/Fishermans Canoe God"
+                    },
+                    {
+                        "name": "Information Plaque - Mayan Gods",
+                        "ref": "Museum/Gods/Information Plaque/Mayan Gods"
+                    },
+                    {
+                        "name": "Information Plaque - Thor",
+                        "ref": "Museum/Gods/Information Plaque/Thor"
+                    },
+                    {
+                        "name": "Information Plaque - Celtic Janus Sculpture",
+                        "ref": "Museum/Gods/Information Plaque/Celtic Janus Sculpture"
+                    },
+                    {
+                        "name": "Information Plaque - Sumerian Bull God",
+                        "ref": "Museum/Gods/Information Plaque/Sumerian Bull God"
+                    },
+                    {
+                        "name": "Information Plaque - Sumerian Lyre",
+                        "ref": "Museum/Gods/Information Plaque/Sumerian Lyre"
+                    },
+                    {
+                        "name": "Information Plaque - Chuen",
+                        "ref": "Museum/Gods/Information Plaque/Chuen"
+                    },
+                    {
+                        "name": "Gods - Puzzle Solved Lyre",
+                        "ref": "Museum/Gods/Puzzle Solved Lyre"
+                    },
+                    {
+                        "name": "Gods - Puzzle Solved Red Door",
+                        "ref": "Museum/Gods/Puzzle Solved Red Door"
+                    },
+                    {
+                        "name": "Gods - Final Riddle Norse God Stone Message",
+                        "ref": "Museum/Gods/Final Riddle Norse God Stone Message"
+                    },
+                    {
+                        "name": "Fortune Teller - Puzzle Solved Fortune Teller Door",
+                        "ref": "Museum/Fortune Teller/Puzzle Solved Fortune Teller Door"
+                    },
+                    {
+                        "name": "Fortune Teller - Flashback Memory Obtained Merricks Ghost",
+                        "ref": "Museum/Fortune Teller/Flashback Memory Obtained Merricks Ghost"
+                    },
+                    {
+                        "name": "Fortune Teller - Final Riddle Fortune Teller",
+                        "ref": "Museum/Fortune Teller/Final Riddle Fortune Teller"
+                    },
+                    {
+                        "name": "Inventions - Puzzle Solved Alchemy",
+                        "ref": "Museum/Inventions/Puzzle Solved Alchemy"
+                    },
+                    {
+                        "name": "Information Plaque - Coincidence or Extraterrestrial Visits",
+                        "ref": "Museum/Planetarium/Information Plaque/Coincidence or Extraterrestrial Visits"
+                    },
+                    {
+                        "name": "Information Plaque - Planets",
+                        "ref": "Museum/Planetarium/Information Plaque/Planets"
+                    },
+                    {
+                        "name": "Information Plaque - Astronomical Construction",
+                        "ref": "Museum/Planetarium/Information Plaque/Astronomical Construction"
+                    },
+                    {
+                        "name": "Information Plaque - Aliens",
+                        "ref": "Museum/Planetarium/Information Plaque/Aliens"
+                    },
+                    {
+                        "name": "Planetarium - Puzzle Solved UFO Symbols",
+                        "ref": "Museum/Planetarium/Puzzle Solved UFO Symbols"
+                    },
+                    {
+                        "name": "Planetarium - Final Riddle Planets Aligned",
+                        "ref": "Museum/Planetarium/Final Riddle Planets Aligned"
+                    },
+                    {
+                        "name": "Information Plaque - Lycanthropy",
+                        "ref": "Museum/Myths/Information Plaque/Lycanthropy"
+                    },
+                    {
+                        "name": "Information Plaque - Cyclops",
+                        "ref": "Museum/Myths/Information Plaque/Cyclops"
+                    },
+                    {
+                        "name": "Information Plaque - African Creation Myth",
+                        "ref": "Museum/Myths/Information Plaque/African Creation Myth"
+                    },
+                    {
+                        "name": "Information Plaque - Apophis the Serpent",
+                        "ref": "Museum/Myths/Information Plaque/Apophis the Serpent"
+                    },
+                    {
+                        "name": "Information Plaque - Death",
+                        "ref": "Museum/Myths/Information Plaque/Death"
+                    },
+                    {
+                        "name": "Myths - Puzzle Solved Anansi Music Box",
+                        "ref": "Museum/Myths/Puzzle Solved Anansi Music Box"
+                    },
+                    {
+                        "name": "Myths - Flashback Memory Obtained Ancient Astrology",
+                        "ref": "Museum/Myths/Flashback Memory Obtained Ancient Astrology"
+                    },
+                    {
+                        "name": "Puzzle Hints - Gallows Information Plaque",
+                        "ref": "Museum/Torture/Puzzle Hints/Gallows Information Plaque"
+                    },
+                    {
+                        "name": "Information Plaque - Guillotine",
+                        "ref": "Museum/Torture/Information Plaque/Guillotine"
+                    },
+                    {
+                        "name": "Torture - Puzzle Solved Gallows",
+                        "ref": "Museum/Torture/Puzzle Solved Gallows"
+                    },
+                    {
+                        "name": "Torture - Final Riddle Guillotine Dropped",
+                        "ref": "Museum/Torture/Final Riddle Guillotine Dropped"
+                    },
+                    {
+                        "name": "Puzzle Hints - Mastermind Information Plaque",
+                        "ref": "Museum/Puzzle Room/Puzzle Hints/Mastermind Information Plaque"
+                    },
+                    {
+                        "name": "Puzzle Room - Puzzle Solved Mastermind",
+                        "ref": "Museum/Puzzle Room/Puzzle Solved Mastermind"
+                    },
+                    {
+                        "name": "Puzzle Room - Puzzle Solved Marble Flipper",
+                        "ref": "Museum/Puzzle Room/Puzzle Solved Marble Flipper"
+                    },
+                    {
+                        "name": "Puzzle Room - Puzzle Solved Skull Dial Door",
+                        "ref": "Museum/Puzzle Room/Puzzle Solved Skull Dial Door"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Water",
+                        "ref": "Museum/Ixupi/Ixupi Captured Water"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Wax",
+                        "ref": "Museum/Ixupi/Ixupi Captured Wax"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Ash",
+                        "ref": "Museum/Ixupi/Ixupi Captured Ash"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Oil",
+                        "ref": "Museum/Ixupi/Ixupi Captured Oil"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Cloth",
+                        "ref": "Museum/Ixupi/Ixupi Captured Cloth"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Wood",
+                        "ref": "Museum/Ixupi/Ixupi Captured Wood"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Crystal",
+                        "ref": "Museum/Ixupi/Ixupi Captured Crystal"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Sand",
+                        "ref": "Museum/Ixupi/Ixupi Captured Sand"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Metal",
+                        "ref": "Museum/Ixupi/Ixupi Captured Metal"
+                    },
+                    {
+                        "name": "Ixupi - Ixupi Captured Lightning",
+                        "ref": "Museum/Ixupi/Ixupi Captured Lightning"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "Overworld",
+                        "x": 1919,
+                        "y": 2085,
+                        "size": 6
+                    }
+                ]
+            }
+        ]
+    }
+]

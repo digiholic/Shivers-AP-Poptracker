@@ -1,0 +1,439 @@
+[
+    {
+        "name": "Sand(Top)",
+        "type": "toggle",
+        "img": "images/items/Sand(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Sand(Top)"
+    },
+    {
+        "name": "Sand(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Sand(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Sand(Bottom)"
+    },
+    {
+        "name": "SandPot",
+        "type": "toggle",
+        "img": "images/items/SandPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "SandPot"
+    },
+    {
+        "name": "Water(Top)",
+        "type": "toggle",
+        "img": "images/items/Water(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Water(Top)"
+    },
+    {
+        "name": "Water(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Water(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Water(Bottom)"
+    },
+    {
+        "name": "WaterPot",
+        "type": "toggle",
+        "img": "images/items/WaterPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "WaterPot"
+    },
+    {
+        "name": "Cloth(Top)",
+        "type": "toggle",
+        "img": "images/items/Cloth(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Cloth(Top)"
+    },
+        {
+        "name": "Cloth(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Cloth(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Cloth(Bottom)"
+    },
+    {
+        "name": "ClothPot",
+        "type": "toggle",
+        "img": "images/items/ClothPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ClothPot"
+    },
+    {
+        "name": "Ash(Top)",
+        "type": "toggle",
+        "img": "images/items/Ash(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Ash(Top)"
+    },
+    {
+        "name": "Ash(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Ash(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Ash(Bottom)"
+    },
+    {
+        "name": "AshPot",
+        "type": "toggle",
+        "img": "images/items/AshPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "AshPot"
+    },
+    {
+        "name": "Crystal(Top)",
+        "type": "toggle",
+        "img": "images/items/Crystal(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Crystal(Top)"
+    },
+    {
+        "name": "Crystal(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Crystal(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Crystal(Bottom)"
+    },
+    {
+        "name": "CrystalPot",
+        "type": "toggle",
+        "img": "images/items/CrystalPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "CrystalPot"
+    },
+    {
+        "name": "Lightning(Top)",
+        "type": "toggle",
+        "img": "images/items/Lightning(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Lightning(Top)"
+    },
+    {
+        "name": "Lightning(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Lightning(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Lightning(Bottom)"
+    },
+    {
+        "name": "LightningPot",
+        "type": "toggle",
+        "img": "images/items/LightningPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "LightningPot"
+    },
+    {
+        "name": "Oil(Top)",
+        "type": "toggle",
+        "img": "images/items/Oil(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Oil(Top)"
+    },
+    {
+        "name": "Oil(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Oil(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Oil(Bottom)"
+    },
+    {
+        "name": "OilPot",
+        "type": "toggle",
+        "img": "images/items/OilPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "OilPot"
+    },
+    {
+        "name": "Metal(Top)",
+        "type": "toggle",
+        "img": "images/items/Metal(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Metal(Top)"
+    },
+{
+        "name": "Metal(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Metal(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Metal(Bottom)"
+    },
+    {
+        "name": "MetalPot",
+        "type": "toggle",
+        "img": "images/items/MetalPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "MetalPot"
+    },
+    {
+        "name": "Wax(Top)",
+        "type": "toggle",
+        "img": "images/items/Wax(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Wax(Top)"
+    },
+    {
+        "name": "Wax(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Wax(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Wax(Bottom)"
+    },
+    {
+        "name": "WaxPot",
+        "type": "toggle",
+        "img": "images/items/WaxPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "WaxPot"
+    },
+    {
+        "name": "Wood(Top)",
+        "type": "toggle",
+        "img": "images/items/Wood(Top).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Wood(Top)"
+    },
+    {
+        "name": "Wood(Bottom)",
+        "type": "toggle",
+        "img": "images/items/Wood(Bottom).png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Wood(Bottom)"
+    },
+    {
+        "name": "WoodPot",
+        "type": "toggle",
+        "img": "images/items/WoodPot.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "WoodPot"
+    },
+    {
+        "name": "EgyptRoom",
+        "type": "toggle",
+        "img": "images/items/EgyptRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "EgyptRoom"
+    },
+    {
+        "name": "BedroomElevator",
+        "type": "toggle",
+        "img": "images/items/BedroomElevator.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "BedroomElevator"
+    },
+    {
+        "name": "Library",
+        "type": "toggle",
+        "img": "images/items/Library.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Library"
+    },
+    {
+        "name": "TortureRoom",
+        "type": "toggle",
+        "img": "images/items/TortureRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "TortureRoom"
+    },
+    {
+        "name": "Three-FloorElevator",
+        "type": "toggle",
+        "img": "images/items/Three-FloorElevator.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Three-FloorElevator"
+    },
+    {
+        "name": "Janitor'sCloset",
+        "type": "toggle",
+        "img": "images/items/Janitor'sCloset.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Janitor'sCloset"
+    },    
+    {
+        "name": "PrehistoricRoom",
+        "type": "toggle",
+        "img": "images/items/PrehistoricRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "PrehistoricRoom"
+    },
+    {
+        "name": "Greenhouse",
+        "type": "toggle",
+        "img": "images/items/Greenhouse.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Greenhouse"
+    },
+    {
+        "name": "easierlyre",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "easierlyre stage1",
+                "inherit_codes": true,
+                "img": "/images/items/easierlyre.png",
+                "codes": "easierlyre, easierlyre_stage1"
+            },
+            {
+                "name": "easierlyre stage2",
+                "inherit_codes": true,
+                "img": "/images/items/easierlyre.png",
+                "codes": "easierlyre_stage2"
+            },
+            {
+                "name": "easierlyre stage3",
+                "inherit_codes": true,
+                "img": "/images/items/easierlyre.png",
+                "codes": "easierlyre_stage3"
+            }
+        ]
+    },
+    {
+        "name": "Workshop",
+        "type": "toggle",
+        "img": "images/items/Workshop.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Workshop"
+    },
+    {
+        "name": "crawling",
+        "type": "toggle",
+        "img": "images/items/crawling.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "crawling"
+    },
+    {
+        "name": "OceanRoom",
+        "type": "toggle",
+        "img": "images/items/OceanRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "OceanRoom"
+    },
+    {
+        "name": "FrontDoor",
+        "type": "toggle",
+        "img": "images/items/FrontDoor.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "FrontDoor"
+    },
+    {
+        "name": "UFORoom",
+        "type": "toggle",
+        "img": "images/items/UFORoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "UFORoom"
+    },
+    {
+        "name": "OfficeElevator",
+        "type": "toggle",
+        "img": "images/items/OfficeElevator.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "OfficeElevator"
+    },
+    {
+        "name": "PuzzleRoom",
+        "type": "toggle",
+        "img": "images/items/PuzzleRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "PuzzleRoom"
+    },
+    {
+        "name": "Bedroom",
+        "type": "toggle",
+        "img": "images/items/Bedroom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Bedroom"
+    },
+    
+    {
+        "name": "UndergroundLake",
+        "type": "toggle",
+        "img": "images/items/UndergroundLake.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "UndergroundLake"
+    },
+    {
+        "name": "ProjectorRoom",
+        "type": "toggle",
+        "img": "images/items/ProjectorRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ProjectorRoom"
+    },
+    {
+        "name": "ShamanRoom",
+        "type": "toggle",
+        "img": "images/items/ShamanRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "ShamanRoom"
+    },
+    {
+        "name": "GeneratorRoom",
+        "type": "toggle",
+        "img": "images/items/GeneratorRoom.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "GeneratorRoom"
+    },
+    {
+        "name": "Office",
+        "type": "toggle",
+        "img": "images/items/Office.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "Office"
+    }
+]
